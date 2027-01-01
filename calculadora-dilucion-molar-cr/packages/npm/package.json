@@ -1,0 +1,28 @@
+{
+  "name": "calculadora-dilucion-molar-cr",
+  "version": "1.0.0",
+  "description": "Calculadora de dilución seriada (C1V1=C2V2) y conversión de molaridad para laboratorio en español.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "dilucion-molar-cr": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "laboratorio",
+    "dilucion",
+    "molaridad",
+    "quimica",
+    "soluciones",
+    "espanol"
+  ],
+  "author": "Peptides Costa Rica",
+  "license": "MIT",
+  "homepage": "https://peptides.co.cr/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nbkdevs/calculadora-dilucion-molar-cr.git"
+  }
+}

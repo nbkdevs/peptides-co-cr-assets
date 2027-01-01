@@ -1,0 +1,13 @@
+[package]
+name = "analizador_secuencia_masa_cr"
+version = "1.0.0"
+edition = "2021"
+description = "Analizador de secuencias de aminoácidos: peso molecular (Da), pI, carga neta a pH 7 y GRAVY."
+license = "MIT"
+homepage = "https://peptides.co.cr/productos/"
+repository = "https://github.com/nbkdevs/analizador-secuencia-masa-cr"
+readme = "README.md"
+keywords = ["bioinformatics", "chemistry", "laboratory", "sequence", "molecular-weight"]
+categories = ["science"]
+
+[dependencies]

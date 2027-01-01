@@ -1,0 +1,37 @@
+{
+  "name": "analizador-secuencia-masa-cr",
+  "displayName": "Analizador de Secuencia y Masa Molecular",
+  "description": "Calcula masa molecular (Da), carga neta a pH 7, pI y GRAVY de secuencias de aminoácidos en VS Code.",
+  "version": "1.0.0",
+  "publisher": "nbkdevs",
+  "license": "MIT",
+  "icon": "icon.png",
+  "homepage": "https://peptides.co.cr/productos/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nbkdevs/analizador-secuencia-masa-cr"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "laboratorio",
+    "masa-molecular",
+    "secuencia",
+    "quimica",
+    "espanol"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "analizadorSecuenciaCr.analizar",
+        "title": "Laboratorio: Analizar Secuencia y Masa Molecular"
+      }
+    ]
+  }
+}

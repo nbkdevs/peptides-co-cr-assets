@@ -1,0 +1,71 @@
+{
+  "manifest_version": 3,
+  "name": "Laboratorio Verde — Tema sereno",
+  "version": "1.0.0",
+  "description": "Tema de navegador con tonos verde azulado de laboratorio y un patrón molecular discreto.",
+  "homepage_url": "https://peptides.co.cr/",
+  "icons": {
+    "128": "icons/icon128.png"
+  },
+  "theme": {
+    "images": {
+      "theme_ntp_background": "images/ntp_background.png"
+    },
+    "colors": {
+      "frame": [
+        16,
+        55,
+        64
+      ],
+      "frame_inactive": [
+        45,
+        78,
+        82
+      ],
+      "toolbar": [
+        240,
+        244,
+        235
+      ],
+      "tab_text": [
+        20,
+        55,
+        59
+      ],
+      "tab_background_text": [
+        235,
+        243,
+        235
+      ],
+      "bookmark_text": [
+        20,
+        55,
+        59
+      ],
+      "ntp_background": [
+        20,
+        65,
+        72
+      ],
+      "ntp_text": [
+        244,
+        246,
+        234
+      ],
+      "ntp_link": [
+        242,
+        196,
+        145
+      ],
+      "button_background": [
+        240,
+        244,
+        235
+      ]
+    },
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_repeat": "no-repeat"
+    }
+  }
+}

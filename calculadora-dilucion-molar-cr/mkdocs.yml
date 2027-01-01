@@ -1,0 +1,6 @@
+site_name: Calculadora de Dilución y Molaridad de Laboratorio
+theme:
+  name: mkdocs
+  language: es
+nav:
+  - Inicio: index.md

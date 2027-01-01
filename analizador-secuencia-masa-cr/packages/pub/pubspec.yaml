@@ -1,0 +1,11 @@
+name: analizador_secuencia_masa_cr
+description: "Analizador en Dart de secuencias de aminoácidos: peso molecular en Da, carga neta a pH 7, pI, GRAVY y extinción a 280 nm."
+version: 1.0.0
+homepage: https://peptides.co.cr/productos/
+repository: https://github.com/nbkdevs/analizador-secuencia-masa-cr
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dev_dependencies:
+  test: ^1.24.0
